@@ -26,6 +26,26 @@ flowchart TD
 | [fin-tracker](https://github.com/svsramakrishnanaidu-rgb/fin-tracker) | Flutter UI, local expense storage and integer arithmetic |
 | [leo2.0ai](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai) | Planned agent architecture and reference permission policy |
 
+## Inside the six projects
+
+| Project | What to inspect | Example |
+| --- | --- | --- |
+| HYDRO AI | [Speech planning checks](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/498cf773048449f5df8041983376c727f1377cee/scripts/speech-selftest.mjs) | One check converts ₹1,250 into English words. Another checks that the planner uses the Telugu word for rupees in a Telugu sentence. |
+| DHRUVA AI | [District registry](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/f22e4a53b898741cea3c12eae8262360ab4c6165/src/data/ap-districts.ts) and [crop calculators](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/f22e4a53b898741cea3c12eae8262360ab4c6165/src/lib/calculators.ts) | The registry connects 26 district entries to local crop lists. The calculator table contains 18 crop entries with seed rates, growing durations and water requirements. |
+| LIMITLESS | [Search implementation](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/fad4a741bb044e6e47b06d522882416882edf13b/lib/ai/retrieval.ts) and [retrieval tests](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/fad4a741bb044e6e47b06d522882416882edf13b/lib/ai/retrieval.test.ts) | A search can return up to three articles and two plant entries. Tests cover common-name matches and the message returned when no entry matches. |
+| LEO.AI | [Complaint storage](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/6fe1646e495c25c16d2fab080617290679b2854d/src/lib/storage.ts) | The prototype saves a report in the browser, finds it by tracking ID and adds a dated entry when its status changes. |
+| FinTrack | [Expense storage tests](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/3cb40aead28f20d93bdf9d4c5e5ac6d6052de5a0/test/expense_provider_test.dart) | Tests follow an expense through creation, editing and deletion. They also cover recovering from a failed storage read. |
+| LEO 2.0 AI | [Consent policy](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/24e14d0e31b8a4a73a055f911d1510e48d5b565a/leo_core/policy.py) and [policy tests](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/24e14d0e31b8a4a73a055f911d1510e48d5b565a/tests/test_policy.py) | The reference policy checks who granted access, which file it covers and whether the grant is still valid. An external write requires fresh approval. |
+
+### Reproduce the recorded results
+
+From the root of a checkout at the linked revision, run the corresponding command.
+
+| Project revision | Runtime and command | Recorded result |
+| --- | --- | --- |
+| [Hybridai at 498cf77](https://github.com/svsramakrishnanaidu-rgb/Hybridai/commit/498cf773048449f5df8041983376c727f1377cee) | Node.js 24.22.3 · `node scripts/speech-selftest.mjs` | 227 of 227 speech-planning assertions passed. Playback quality and live provider availability require separate checks. |
+| [leo2.0ai at 24e14d0](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/commit/24e14d0e31b8a4a73a055f911d1510e48d5b565a) | Python 3.12.16 · `python3 -m unittest discover -s tests -p test_policy.py` | 11 of 11 reference policy tests passed. This suite exercises the Python decision logic. |
+
 ## Shared engineering principles
 
 ~~~mermaid
