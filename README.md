@@ -9,7 +9,7 @@
 Building practical, human-centered software and exploring multi-model AI systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/s-v-s-ramakrishna-naidu-39611a444/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-713B91?style=for-the-badge)](https://github.com/svsramakrishnanaidu-rgb)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-713B91?style=for-the-badge)](https://github.com/svsramakrishnanaidu-rgb/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md)
 [![Repositories](https://img.shields.io/badge/GitHub-Projects-171717?style=for-the-badge&logo=github)](https://github.com/svsramakrishnanaidu-rgb?tab=repositories)
 
 </div>
@@ -23,6 +23,12 @@ Building practical, human-centered software and exploring multi-model AI systems
 An AI orchestration application exploring model routing, evidence verification, streaming responses, consent-based memory, voice interaction and a WebGL holographic interface. It is a software orchestration layer, not a new foundation model or conscious system. Provider availability and live performance vary.
 
 [Explore source and architecture](https://github.com/svsramakrishnanaidu-rgb/Hybridai)
+
+## Project milestones
+
+- **FinTrack** stores expenses in paise. Tests cover saving and restoring an amount without losing a paise and displaying it with Indian digit grouping, such as ₹12,34,567.89. [Currency tests](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_model_test.dart)
+- **LEO.AI** includes English, Telugu and Hindi text for reporting civic issues, including local-language labels for potholes, broken streetlights and water leaks. [Translation dictionaries](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/src/lib/i18n.ts)
+- **LEO 2.0** includes tests for its reference permission policy. They cover expired consent, revoked consent and requests to act on a different file from the one the user approved. [Consent tests](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/tests/test_policy.py)
 
 ## Selected projects
 
