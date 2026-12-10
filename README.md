@@ -33,6 +33,41 @@ An AI orchestration application exploring model routing, evidence verification, 
 - **LEO.AI** includes English, Telugu and Hindi text for reporting civic issues, including local-language labels for potholes, broken streetlights and water leaks. [Translation dictionaries](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/src/lib/i18n.ts)
 - **LEO 2.0** includes tests for its reference permission policy. They cover expired consent, revoked consent and requests to act on a different file from the one the user approved. [Consent tests](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/tests/test_policy.py)
 
+## GitHub achievements
+
+**3 of 6 free achievement types earned** as of December 10, 2026. These six have 18 milestones when each base award and tier upgrade is counted once. [Official achievement history](https://github.com/svsramakrishnanaidu-rgb?tab=achievements)
+
+<details>
+<summary>Earned badges, next targets and tier thresholds</summary>
+
+| Achievement | Profile status | Activity | Base | Bronze | Silver | Gold |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| Quickdraw | Earned | Close an issue or pull request within five minutes of opening it | 1 | — | — | — |
+| YOLO | Earned | Merge a pull request without a review | 1 | — | — | — |
+| Pull Shark | Earned · base | Author pull requests that are merged | 2 | 16 | 128 | 1,024 |
+| Pair Extraordinaire | Upcoming | Co-author commits in merged pull requests | 1 | 10 | 24 | 48 |
+| Galaxy Brain | Upcoming | Receive accepted answers in eligible GitHub Discussions | 2 | 8 | 16 | 32 |
+| Starstruck | Upcoming | Receive stars on a single repository | 16 | 128 | 512 | 4,096 |
+
+GitHub awards achievements automatically. The thresholds above come from community observations. [GitHub’s profile documentation](https://docs.github.com/en/account-and-profile/reference/profile-reference#earning-achievements) · [Community tier reference](https://github.com/Schweinepriester/github-profile-achievements) · [My public merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Asvsramakrishnanaidu-rgb&type=pullrequests)
+
+</details>
+
+<details>
+<summary>Other known achievements and their availability</summary>
+
+| Availability | Achievements |
+| --- | --- |
+| Public sponsorship | Public Sponsor |
+| Associated with improvements to GitHub’s own interface. Public eligibility is unclear. | Finishing Touch |
+| Disabled, according to community records | Heart On Your Sleeve, Open Sourcerer |
+| Past events | Arctic Code Vault Contributor, Mars 2020 Contributor |
+| Internal GitHub programs, according to community records | Proxima Pioneer, Proxima Staffshipper, Proxima Staffuser |
+
+[Community achievement catalog](https://github.com/Schweinepriester/github-profile-achievements)
+
+</details>
+
 ## Selected projects
 
 | Project | Focus | Status |
