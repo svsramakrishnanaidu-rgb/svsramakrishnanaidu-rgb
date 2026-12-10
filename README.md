@@ -26,6 +26,9 @@ An AI orchestration application exploring model routing, evidence verification, 
 
 ## Project milestones
 
+- **HYDRO AI** passed 227 of 227 speech-planning checks, including recognizing Telugu written in Latin letters and turning ₹1,250 into spoken words. [Speech checks](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/498cf773048449f5df8041983376c727f1377cee/scripts/speech-selftest.mjs)
+- **DHRUVA AI** maps crops to 26 Andhra Pradesh district entries and includes calculator reference data for 18 crops. [District registry](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/f22e4a53b898741cea3c12eae8262360ab4c6165/src/data/ap-districts.ts) · [Crop reference table](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/f22e4a53b898741cea3c12eae8262360ab4c6165/src/lib/calculators.ts)
+- **LIMITLESS** matches questions against plant names and articles. Its tests cover common-name lookups, toxicity notes and what happens when a search finds no match. [Retrieval tests](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/fad4a741bb044e6e47b06d522882416882edf13b/lib/ai/retrieval.test.ts)
 - **FinTrack** stores expenses in paise. Tests cover saving and restoring an amount without losing a paise and displaying it with Indian digit grouping, such as ₹12,34,567.89. [Currency tests](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_model_test.dart)
 - **LEO.AI** includes English, Telugu and Hindi text for reporting civic issues, including local-language labels for potholes, broken streetlights and water leaks. [Translation dictionaries](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/src/lib/i18n.ts)
 - **LEO 2.0** includes tests for its reference permission policy. They cover expired consent, revoked consent and requests to act on a different file from the one the user approved. [Consent tests](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/tests/test_policy.py)
@@ -78,4 +81,4 @@ LEO.AI is not an official government service. Project links and source documenta
 
 ## Engineering guide
 
-[Explore working mechanisms, architecture diagrams and acceptance criteria](ENGINEERING_GUIDE.md). The guide distinguishes documented functionality from proposed improvements and tests that still require execution.
+[Explore the source files and reproduce the recorded test results](ENGINEERING_GUIDE.md#inside-the-six-projects).
