@@ -46,6 +46,21 @@ From the root of a checkout at the linked revision, run the corresponding comman
 | [Hybridai at 498cf77](https://github.com/svsramakrishnanaidu-rgb/Hybridai/commit/498cf773048449f5df8041983376c727f1377cee) | Node.js 24.22.3 · `node scripts/speech-selftest.mjs` | 227 of 227 speech-planning assertions passed. Playback quality and live provider availability require separate checks. |
 | [leo2.0ai at 24e14d0](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/commit/24e14d0e31b8a4a73a055f911d1510e48d5b565a) | Python 3.12.16 · `python3 -m unittest discover -s tests -p test_policy.py` | 11 of 11 reference policy tests passed. This suite exercises the Python decision logic. |
 
+## Run the project examples
+
+Run each command from its own repository root. The examples use bundled data or local functions and require no model credentials.
+
+| Project | Command | What to look for |
+| --- | --- | --- |
+| [HYDRO AI](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/main/examples/spoken-currency.mjs) | `node examples/spoken-currency.mjs` | The same rupee amount becomes spoken text in English and Telugu. |
+| [FinTrack](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/examples/paise_total.dart) | `dart examples/paise_total.dart 125.50 49.25` | The sum is 17,475 paise, formatted as ₹174.75. |
+| [DHRUVA AI](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/main/examples/water-depth.mjs) | `node examples/water-depth.mjs` | A 20 mm water depth over one acre corresponds to 80,937 litres after rounding. |
+| [LEO.AI](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/examples/lookup-demo.mjs) | `node examples/lookup-demo.mjs LEO-2026-1001` | A seeded pothole report has a four-event sample timeline. |
+| [LIMITLESS](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/main/examples/library-search.ts) | `npx --no-install vite-node examples/library-search.ts tulasi` | A lexical search returns library and plant records for holy basil. Run `npm ci` first. |
+| [LEO 2.0](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/examples/consent_decisions.py) | `python3 -m examples.consent_decisions` | A scoped read returns AUTO, an external write returns ASK and a revoked grant returns DENY. |
+
+Use Node.js 24 for the direct TypeScript imports, a compatible Dart 3 SDK for the FinTrack example, and Python 3.11 or newer for the reference policy.
+
 ## Shared engineering principles
 
 ~~~mermaid
