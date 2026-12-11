@@ -70,6 +70,8 @@ flowchart TD
 
 ## Project milestones
 
+These 18 engineering milestones link to implementations and tests across my six projects.
+
 - **HYDRO AI** passed 227 of 227 speech-planning checks, including recognizing Telugu written in Latin letters and turning ₹1,250 into spoken words. [Speech checks](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/498cf773048449f5df8041983376c727f1377cee/scripts/speech-selftest.mjs)
 - **DHRUVA AI** maps crops to 26 Andhra Pradesh district entries and includes calculator reference data for 18 crops. [District registry](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/f22e4a53b898741cea3c12eae8262360ab4c6165/src/data/ap-districts.ts) · [Crop reference table](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/f22e4a53b898741cea3c12eae8262360ab4c6165/src/lib/calculators.ts)
 - **LIMITLESS** matches questions against plant names and articles. Its tests cover common-name lookups, toxicity notes and what happens when a search finds no match. [Retrieval tests](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/fad4a741bb044e6e47b06d522882416882edf13b/lib/ai/retrieval.test.ts)
@@ -77,9 +79,29 @@ flowchart TD
 - **LEO.AI** includes English, Telugu and Hindi text for reporting civic issues, including local-language labels for potholes, broken streetlights and water leaks. [Translation dictionaries](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/src/lib/i18n.ts)
 - **LEO 2.0** includes tests for its reference permission policy. They cover expired consent, revoked consent and requests to act on a different file from the one the user approved. [Consent tests](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/tests/test_policy.py)
 
+<details>
+<summary>Explore 12 more engineering milestones</summary>
+
+| Project | Implementation milestone | Behavior you can verify |
+| --- | --- | --- |
+| HYDRO AI | [Adaptive model ranking](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/main/src/core/router.ts) | After three recorded calls, the router estimates a model’s reliability from its successes and failures. |
+| HYDRO AI | [Contradiction tracking](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/main/src/core/claims.ts) | When two similar claims have opposite polarity, the claim ledger keeps them separate and records the conflict. |
+| DHRUVA AI | [District crop lists](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/main/src/data/ap-districts.ts) | The district lookup preserves the curated crop order and appends additional matches once per crop slug. |
+| DHRUVA AI | [Water-depth conversion](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/main/examples/water-depth.mjs) | A worked example converts a depth of 20 mm across one acre into 80,937 litres. |
+| FinTrack | [Recovery from a failed save](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart) | A simulated storage failure leaves the previous expense list intact. |
+| FinTrack | [Partial record recovery](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart) | The loader skips a damaged record and restores valid expenses alongside it. |
+| LEO.AI | [Offline report classification](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/src/lib/ai.ts) | When provider classification is unavailable, keyword scores select the report category. |
+| LEO.AI | [Tracking by ID](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/examples/lookup-demo.mjs) | The demo finds a pothole report and prints the four stages in its sample timeline. |
+| LIMITLESS | [Partial wellness logs](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/main/lib/health.test.ts) | The summary scores only the measures the user logged and signals when no data is available. |
+| LIMITLESS | [Language fallback](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/main/lib/health.test.ts) | An unknown language code resolves to English, and missing translations have a tested fallback. |
+| LEO 2.0 AI | [Approval for external writes](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/examples/consent_decisions.py) | The same scoped file grant permits a read and asks for fresh approval before a rename. |
+| LEO 2.0 AI | [Unknown action handling](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/tests/test_policy.py) | The reference policy returns `DENY` when it cannot recognize an action’s impact. |
+
+</details>
+
 ## GitHub achievements
 
-**3 of 6 free achievement types earned** as of December 10, 2026. These six have 18 milestones when each base award and tier upgrade is counted once. [Official achievement history](https://github.com/svsramakrishnanaidu-rgb?tab=achievements)
+**3 of 6 free achievement types earned** as of December 11, 2026. These six have 18 milestones when each base award and tier upgrade is counted once. [Official achievement history](https://github.com/svsramakrishnanaidu-rgb?tab=achievements)
 
 <details>
 <summary>Earned badges, next targets and tier thresholds</summary>
