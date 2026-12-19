@@ -1,82 +1,135 @@
-# Developer portfolio — Architecture and project review index
+# Engineering notes
 
-This companion to the [profile README](README.md) provides a technical reading route through the six project repositories. It distinguishes software applications, independent prototypes and research specifications. It is not a claim that every feature is live or that all projects share a backend.
+[Portfolio](README.md) · [Browser demos](#browser-demos) · [Local examples](#run-the-project-examples) · [Design decisions](#inside-the-six-projects) · [Test results](#reproduce-the-recorded-results)
 
-## Portfolio relationship map
+## Browser demos
 
-~~~mermaid
-flowchart TD
- P[Developer portfolio]
- P --> H[HYDRO AI - orchestration application]
- P --> D[DHRUVA AI - agriculture]
- P --> L[LEO.AI - civic prototype]
- P --> W[LIMITLESS - wellness education]
- P --> F[FinTrack - expense journal]
- P --> A[LEO 2.0 - agent specification]
-~~~
-
-## Technical reading paths
-
-| Repository | Suggested reviewer focus |
-| --- | --- |
-| [Hybridai](https://github.com/svsramakrishnanaidu-rgb/Hybridai) | Model routing, claim evaluation, voice/vision and provider boundaries |
-| [dhruvaai](https://github.com/svsramakrishnanaidu-rgb/dhruvaai) | React/TanStack route organization and agricultural data quality |
-| [leo-ai](https://github.com/svsramakrishnanaidu-rgb/leo-ai) | Browser-local report lifecycle and client/server security boundary |
-| [limitless](https://github.com/svsramakrishnanaidu-rgb/limitless) | Health education, server-side provider failover and privacy |
-| [fin-tracker](https://github.com/svsramakrishnanaidu-rgb/fin-tracker) | Flutter UI, local expense storage and integer arithmetic |
-| [leo2.0ai](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai) | Planned agent architecture and reference permission policy |
-
-## Inside the six projects
-
-| Project | What to inspect | Example |
-| --- | --- | --- |
-| HYDRO AI | [Speech planning checks](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/498cf773048449f5df8041983376c727f1377cee/scripts/speech-selftest.mjs) | One check converts ₹1,250 into English words. Another checks that the planner uses the Telugu word for rupees in a Telugu sentence. |
-| DHRUVA AI | [District registry](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/f22e4a53b898741cea3c12eae8262360ab4c6165/src/data/ap-districts.ts) and [crop calculators](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/f22e4a53b898741cea3c12eae8262360ab4c6165/src/lib/calculators.ts) | The registry connects 26 district entries to local crop lists. The calculator table contains 18 crop entries with seed rates, growing durations and water requirements. |
-| LIMITLESS | [Search implementation](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/fad4a741bb044e6e47b06d522882416882edf13b/lib/ai/retrieval.ts) and [retrieval tests](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/fad4a741bb044e6e47b06d522882416882edf13b/lib/ai/retrieval.test.ts) | A search can return up to three articles and two plant entries. Tests cover common-name matches and the message returned when no entry matches. |
-| LEO.AI | [Complaint storage](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/6fe1646e495c25c16d2fab080617290679b2854d/src/lib/storage.ts) | The prototype saves a report in the browser, finds it by tracking ID and adds a dated entry when its status changes. |
-| FinTrack | [Expense storage tests](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/3cb40aead28f20d93bdf9d4c5e5ac6d6052de5a0/test/expense_provider_test.dart) | Tests follow an expense through creation, editing and deletion. They also cover recovering from a failed storage read. |
-| LEO 2.0 AI | [Consent policy](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/24e14d0e31b8a4a73a055f911d1510e48d5b565a/leo_core/policy.py) and [policy tests](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/24e14d0e31b8a4a73a055f911d1510e48d5b565a/tests/test_policy.py) | The reference policy checks who granted access, which file it covers and whether the grant is still valid. An external write requires fresh approval. |
-
-### Reproduce the recorded results
-
-From the root of a checkout at the linked revision, run the corresponding command.
-
-| Project revision | Runtime and command | Recorded result |
-| --- | --- | --- |
-| [Hybridai at 498cf77](https://github.com/svsramakrishnanaidu-rgb/Hybridai/commit/498cf773048449f5df8041983376c727f1377cee) | Node.js 24.22.3 · `node scripts/speech-selftest.mjs` | 227 of 227 speech-planning assertions passed. Playback quality and live provider availability require separate checks. |
-| [leo2.0ai at 24e14d0](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/commit/24e14d0e31b8a4a73a055f911d1510e48d5b565a) | Python 3.12.16 · `python3 -m unittest discover -s tests -p test_policy.py` | 11 of 11 reference policy tests passed. This suite exercises the Python decision logic. |
+- **DHRUVA AI** — Pick a district and follow a crop from the local list to its reference page. [Open District Explorer](https://dhruvaai-eosin.vercel.app/districts)
+- **LEO.AI** — From the home page, choose **Track** and enter `LEO-2026-1001`. The four stages belong to a sample pothole report. [Open the civic reporting prototype](https://leo-ai-pi.vercel.app/)
+- **LIMITLESS** — Explore the health education catalog. The local example below shows how the assistant searches the underlying records. [Browse the library](https://limitless-ai-three.vercel.app/library)
+- **HYDRO AI** — Explore the chat interface. Live responses depend on the configured providers. The bilingual example runs locally without a key. [Open HYDRO](https://hybraai.vercel.app/)
 
 ## Run the project examples
 
-Run each command from its own repository root. The examples use bundled data or local functions and require no model credentials.
+Each heading links to the source repository. The HYDRO example includes the clone step. For the other projects, run the commands from the root of a local checkout. All six examples use local data and require no AI credentials.
 
-| Project | Command | What to look for |
+### [HYDRO AI](https://github.com/svsramakrishnanaidu-rgb/Hybridai)
+
+With Node.js 24, run the same amount through two language rules.
+
+```sh
+git clone --depth 1 https://github.com/svsramakrishnanaidu-rgb/Hybridai.git
+cd Hybridai
+node examples/spoken-currency.mjs
+```
+
+The English sentence expands ₹1,250 to “one thousand two hundred fifty rupees.” The Telugu sentence ends with “రూపాయలు.” The program prints the text a speech engine would receive. [Speech example](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/main/examples/spoken-currency.mjs)
+
+### [FinTrack](https://github.com/svsramakrishnanaidu-rgb/fin-tracker)
+
+Use Flutter with Dart `^3.13.7`. The first command resolves the package import used by the example.
+
+```sh
+flutter pub get
+dart examples/paise_total.dart 125.50 49.25
+```
+
+The output is `17475 paise = ₹174.75`. Try `123456.99 0.01` to see how a carry across the decimal point produces ₹1,23,457.00. [Currency example](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/examples/paise_total.dart)
+
+### [DHRUVA AI](https://github.com/svsramakrishnanaidu-rgb/dhruvaai)
+
+```sh
+node examples/water-depth.mjs
+```
+
+With Node.js 24, the sample calculates `1 × 4 mm/day × 5 days = 20 mm`. An acre covers 4,046.86 m². Multiplying the depth by that area gives 80,937.2 litres, which rounds to **80,937 litres**. [Water-depth example](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/main/examples/water-depth.mjs)
+
+### [LEO.AI](https://github.com/svsramakrishnanaidu-rgb/leo-ai)
+
+```sh
+node examples/lookup-demo.mjs LEO-2026-1001
+```
+
+With Node.js 24, the lookup prints `pothole (high)` followed by the stages `submitted`, `department_identified`, `under_review` and `work_started`. An unknown ID exits with status 1. [Tracking example](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/examples/lookup-demo.mjs)
+
+### [LIMITLESS](https://github.com/svsramakrishnanaidu-rgb/limitless)
+
+Use Node.js 22 with npm. The first command installs the locked dependencies.
+
+```sh
+npm ci
+npx --no-install vite-node examples/library-search.ts tulasi
+npx --no-install vite-node examples/library-search.ts zzzz qqqq
+```
+
+Compare the plant and article matches for Tulasi with the explicit no-match message for the second query. [Library example](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/main/examples/library-search.ts)
+
+### [LEO 2.0 AI](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai)
+
+```sh
+python3 -m examples.consent_decisions
+```
+
+With Python 3.11 or later, the policy returns `AUTO` for the read, `ASK` for the rename and `DENY` for the read after revocation. All three requests use a simulated file and a fixed clock. [Permission example](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/examples/consent_decisions.py)
+
+## Inside the six projects
+
+### How HYDRO chooses a second model
+
+The router filters out offline providers and ranks the remaining candidates. After it selects the first model, it adds **0.06** for a provider absent from the team and **0.03** for a primary strength absent from the team. These bonuses apply when selecting additional models. [Ranking and team selection](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/main/src/core/router.ts#L57-L107)
+
+Consider two illustrative candidates for the second slot.
+
+| Candidate | Calculation | Score |
+| --- | --- | ---: |
+| A | 0.84 + 0 + 0 | 0.84 |
+| B | 0.80 + 0.06 + 0.03 | **0.89** |
+
+B wins the second slot. If the first model already covered B’s provider, B would score 0.83 and A would win.
+
+```mermaid
+flowchart TD
+    R["Rank online models"] --> A{"Any available?"}
+    A -->|No| E["Return empty team"]
+    A -->|Yes| S["Select highest score"]
+    S --> N{"Team full or pool exhausted?"}
+    N -->|Yes| O["Return team"]
+    N -->|No| B["Score remaining models with bonuses"]
+    B --> P["Add best candidate"]
+    P --> N
+```
+
+### How FinTrack handles a failed save
+
+<p align="center">
+<a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/docs/screenshots/01-dashboard-dark.png"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/fin-tracker/main/docs/screenshots/01-dashboard-dark.png" alt="Dark dashboard with expense totals" width="29%"></a>
+<a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/docs/screenshots/02-add-expense.png"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/fin-tracker/main/docs/screenshots/02-add-expense.png" alt="New expense form" width="29%"></a>
+<a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/docs/screenshots/04-summary.png"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/fin-tracker/main/docs/screenshots/04-summary.png" alt="Monthly spending summary" width="29%"></a>
+</p>
+
+The app parses rupee amounts into integer paise. It writes the proposed records to storage before publishing the new list. The failure test starts with 10,000 paise and simulates a failed attempt to add another 20,000. Both storage and the dashboard retain a single entry worth ₹100. [Parser](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/lib/utils/formatters.dart#L138) · [Save operation](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/lib/providers/expense_provider.dart#L182-L198) · [Regression test](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart#L107-L128)
+
+### How DHRUVA combines two crop lists
+
+A crop can appear in both a district’s curated list and the broader crop index. The lookup emits the curated records first and tracks the crop identifiers it has seen. It then appends only new matches, preserving the order of the district selections. [District lookup](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/main/src/data/ap-districts.ts#L92-L106)
+
+### How LEO.AI finds a report
+
+The tracking page trims the ID and converts it to uppercase. It searches the browser’s saved reports first, then the bundled samples. A new report stays in the browser where it was created. The demo ID works in a fresh browser because it ships with the prototype. [Lookup logic](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/src/pages/TrackPage.tsx#L18-L33) · [Sample records](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/src/lib/storage.ts#L52)
+
+### How LIMITLESS limits search results
+
+The ranker considers up to 24 distinct terms. A match in a plant’s common name scores six points, a scientific name five and a regional name three. The assistant receives up to three articles and two plants. An empty query returns an empty string, while an unmatched search produces an explicit message. [Ranker](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/main/lib/ai/retrieval.ts#L17-L80) · [Search tests](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/main/lib/ai/retrieval.test.ts#L18-L42)
+
+### How LEO 2.0 checks consent
+
+The Python reference policy checks the actor, owner, file, requested capability and expiry. A valid grant can authorize a read automatically. A rename still requires approval, and revoking the grant blocks both operations. The calling application handles execution. [Policy](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/leo_core/policy.py#L58) · [Decision tests](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/tests/test_policy.py)
+
+### Reproduce the recorded results
+
+The following results are tied to the linked revisions. Run each command from the corresponding repository root.
+
+| Project revision | Runtime and command | Recorded result |
 | --- | --- | --- |
-| [HYDRO AI](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/main/examples/spoken-currency.mjs) | `node examples/spoken-currency.mjs` | The same rupee amount becomes spoken text in English and Telugu. |
-| [FinTrack](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/examples/paise_total.dart) | `dart examples/paise_total.dart 125.50 49.25` | The sum is 17,475 paise, formatted as ₹174.75. |
-| [DHRUVA AI](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/main/examples/water-depth.mjs) | `node examples/water-depth.mjs` | A 20 mm water depth over one acre corresponds to 80,937 litres after rounding. |
-| [LEO.AI](https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/examples/lookup-demo.mjs) | `node examples/lookup-demo.mjs LEO-2026-1001` | A seeded pothole report has a four-event sample timeline. |
-| [LIMITLESS](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/main/examples/library-search.ts) | `npx --no-install vite-node examples/library-search.ts tulasi` | A lexical search returns library and plant records for holy basil. Run `npm ci` first. |
-| [LEO 2.0](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/examples/consent_decisions.py) | `python3 -m examples.consent_decisions` | A scoped read returns AUTO, an external write returns ASK and a revoked grant returns DENY. |
-
-Use Node.js 24 for the direct TypeScript imports, a compatible Dart 3 SDK for the FinTrack example, and Python 3.11 or newer for the reference policy.
-
-## Shared engineering principles
-
-~~~mermaid
-flowchart LR
- A[Problem] --> B[Scope and requirements]
- B --> C[Architecture and trust boundaries]
- C --> D[Implementation]
- D --> E[Tests and measured evidence]
- E --> F[Documentation]
- F --> G[Review and iteration]
-~~~
-
-Projects should be evaluated according to their actual scope. A local prototype can demonstrate useful design without providing production infrastructure. A specification can demonstrate architectural thinking without constituting a shipped application. A successful build proves compilation for a particular environment, not real-world accuracy or security.
-
-For AI projects, explain which component calls models, how failure is represented, where credentials are stored and what data leaves the device. For domain applications, identify which information is educational and which requires professional validation. For mobile and web projects, show real interface screenshots tied to a reproducible version. Use source links instead of unsupported user counts, performance claims or professional credentials.
-
-## Proposed portfolio maintenance
-
-Review project status whenever functionality changes. Keep a short profile README and place deeper technical explanations in individual repositories. Track broken links, dependency risks, CI status and unresolved security concerns. Add new case studies only when their scope and attribution are clear. Retain user work and avoid synthetic contributions or unnecessary commits.
+| [Hybridai at 498cf77](https://github.com/svsramakrishnanaidu-rgb/Hybridai/commit/498cf773048449f5df8041983376c727f1377cee) | Node.js 24.22.3 · `node scripts/speech-selftest.mjs` | 227 of 227 speech-planning assertions passed. These checks cover text preparation and routing. |
+| [leo2.0ai at 24e14d0](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/commit/24e14d0e31b8a4a73a055f911d1510e48d5b565a) | Python 3.12.16 · `python3 -m unittest discover -s tests -p test_policy.py` | 11 of 11 reference policy tests passed. This suite exercises the Python decision logic. |
