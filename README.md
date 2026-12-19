@@ -4,7 +4,7 @@
 
 I build web and mobile apps for everyday tasks in India. My projects range from a civic reporting tool in three languages to a speech planner that reads rupee amounts in Telugu and English.
 
-[LinkedIn](https://www.linkedin.com/in/s-v-s-ramakrishna-naidu-39611a444/) · [Projects](#selected-projects) · [Examples](ENGINEERING_GUIDE.md#run-the-project-examples) · [Design notes](ENGINEERING_GUIDE.md#inside-the-six-projects)
+[LinkedIn](https://www.linkedin.com/in/s-v-s-ramakrishna-naidu-39611a444/) · [Projects](#selected-projects) · [FinTrack tour](#fintrack-in-action) · [Examples](ENGINEERING_GUIDE.md#run-the-project-examples) · [Design notes](ENGINEERING_GUIDE.md#inside-the-six-projects)
 
 ![An Andhra street, rice fields and a developer’s desk at sunset](assets/portfolio-cover.webp)
 
@@ -16,14 +16,14 @@ I build web and mobile apps for everyday tasks in India. My projects range from 
 <a href="https://github.com/svsramakrishnanaidu-rgb/Hybridai"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/Hybridai/main/docs/artwork/cover.webp" width="100%" alt="Prisms splitting a beam of light"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/Hybridai">HYDRO AI</a></h3>
 <p><strong>TypeScript · Next.js</strong></p>
-<p>A chat app that compares model responses and prepares English and Telugu text for speech.</p>
+<p>Compare AI responses in chat. The speech example turns ₹1,250 into words in Telugu and English.</p>
 <p><a href="https://hybraai.vercel.app/">Open app</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/main/examples/spoken-currency.mjs">Speech example</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/fin-tracker/main/docs/artwork/cover.webp" width="100%" alt="A pencil and coins on an open ledger"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker">FinTrack</a></h3>
 <p><strong>Dart · Flutter</strong></p>
-<p>An offline expense journal that tracks every paise and groups monthly spending by category.</p>
+<p>Log expenses offline and see where the money goes each month. FinTrack stores amounts in whole paise.</p>
 <p><a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker#app-preview">View screens</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/examples/paise_total.dart">Currency example</a></p>
 </td>
 </tr>
@@ -32,14 +32,14 @@ I build web and mobile apps for everyday tasks in India. My projects range from 
 <a href="https://github.com/svsramakrishnanaidu-rgb/dhruvaai"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/dhruvaai/main/docs/artwork/cover.webp" width="100%" alt="Irrigated fields in Andhra Pradesh"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/dhruvaai">DHRUVA AI</a></h3>
 <p><strong>React · TanStack Start</strong></p>
-<p>Explore crops across 26 districts in Andhra Pradesh and calculate water volume from field depth.</p>
+<p>Explore crops in 26 districts of Andhra Pradesh. See why 20 mm of water over one acre comes to 80,937 litres.</p>
 <p><a href="https://dhruvaai-eosin.vercel.app/districts">Explore districts</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/main/examples/water-depth.mjs">Water calculator</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/svsramakrishnanaidu-rgb/leo-ai"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/leo-ai/main/docs/artwork/cover.webp" width="100%" alt="A cyclist on a street after the rain"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/leo-ai">LEO.AI</a></h3>
 <p><strong>React · TypeScript</strong></p>
-<p>Classify a civic issue and track a sample report in this Telugu, Hindi and English prototype.</p>
+<p>Try a civic reporting prototype in Telugu, Hindi or English. Choose <strong>Track</strong> and enter <code>LEO-2026-1001</code> to follow a sample pothole report.</p>
 <p><a href="https://leo-ai-pi.vercel.app/">Try prototype</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/examples/lookup-demo.mjs">Sample report</a></p>
 </td>
 </tr>
@@ -48,26 +48,35 @@ I build web and mobile apps for everyday tasks in India. My projects range from 
 <a href="https://github.com/svsramakrishnanaidu-rgb/limitless"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/limitless/main/docs/artwork/cover.webp" width="100%" alt="Pressed basil in a field notebook"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/limitless">LIMITLESS</a></h3>
 <p><strong>TypeScript · Next.js</strong></p>
-<p>A health education library that finds plants by regional name and shows safety notes with results.</p>
+<p>Find plants by regional name in a health education library. Try <code>tulasi</code> in the search example to see related articles and safety notes.</p>
 <p><a href="https://limitless-ai-three.vercel.app/library">Browse library</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/limitless/blob/main/examples/library-search.ts">Search example</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/svsramakrishnanaidu-rgb/leo2.0ai"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/leo2.0ai/main/docs/artwork/cover.webp" width="100%" alt="A brass key and glass panels"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/leo2.0ai">LEO 2.0 AI</a></h3>
 <p><strong>Python · Reference policy</strong></p>
-<p>A file access policy that checks consent before a read, a rename or a request after revocation.</p>
+<p>Test three file permissions. Reading returns <code>AUTO</code>, renaming returns <code>ASK</code> and reading after consent is revoked returns <code>DENY</code>.</p>
 <p><a href="https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/leo_core/policy.py#L58">Read policy</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/examples/consent_decisions.py">Example code</a></p>
 </td>
 </tr>
 </table>
 
-## Engineering spotlight
+## FinTrack in action
 
-### What happens if FinTrack can’t save an expense?
+The dashboard shows ₹5,520 in total expenses. Switch to the monthly summary to see how three purchases add up to ₹1,804, with shopping accounting for 72%.
 
-Suppose your journal holds ₹100 and you add ₹200. If the write fails, the dashboard should still show **₹100**. FinTrack saves the proposed list before updating the screen. A test forces the write to fail and checks both the visible total and the stored records.
+<p align="center">
+<a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/docs/screenshots/01-dashboard-dark.png"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/fin-tracker/main/docs/screenshots/01-dashboard-dark.png" alt="Dashboard with ₹5,520 in total expenses and ₹1,804 this month" width="24%"></a>
+<a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/docs/screenshots/02-add-expense.png"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/fin-tracker/main/docs/screenshots/02-add-expense.png" alt="Expense form with amount, category, date and note" width="24%"></a>
+<a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/docs/screenshots/04-summary.png"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/fin-tracker/main/docs/screenshots/04-summary.png" alt="Monthly summary showing shopping as 72% of spending" width="24%"></a>
+<a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/docs/screenshots/08-error-state.png"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/fin-tracker/main/docs/screenshots/08-error-state.png" alt="FinTrack offers Retry when saved expenses cannot be read" width="24%"></a>
+</p>
 
-[Save logic](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/lib/providers/expense_provider.dart#L182-L198) · [Failure test](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart#L107-L128) · [How HYDRO chooses a second model](ENGINEERING_GUIDE.md#how-hydro-chooses-a-second-model)
+**What happens if a save fails?** Say you have ₹100 in expenses and add ₹200. FinTrack writes to storage before updating the dashboard. If that write fails, the total stays at **₹100**. [Save logic](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/lib/providers/expense_provider.dart#L182-L198) · [Failed save test](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart#L107-L128)
+
+**What if the journal won’t open?** The last screen shows a read error. You can retry without clearing your records. The test simulates a failed read, restores access and checks that the error disappears. [Retry test](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart#L130-L143) · [Damaged data test](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart#L186-L196)
+
+[All FinTrack screens](https://github.com/svsramakrishnanaidu-rgb/fin-tracker#app-preview) · [How HYDRO chooses a second model](ENGINEERING_GUIDE.md#how-hydro-chooses-a-second-model)
 
 ## Project milestones
 
