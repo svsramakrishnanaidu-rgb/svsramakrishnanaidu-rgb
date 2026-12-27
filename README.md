@@ -2,11 +2,21 @@
 
 **Software developer** · TypeScript, Flutter and Python
 
-I build web and mobile apps for everyday tasks in India. My projects range from a civic reporting tool in three languages to a speech planner that reads rupee amounts in Telugu and English.
+I build web and mobile apps for learning, personal finance and civic reporting. My current focus is ZORA, a coding platform where learners run code, get feedback and earn XP.
 
-[LinkedIn](https://www.linkedin.com/in/s-v-s-ramakrishna-naidu-39611a444/) · [Projects](#selected-projects) · [FinTrack tour](#fintrack-in-action) · [Examples](ENGINEERING_GUIDE.md#run-the-project-examples) · [Design notes](ENGINEERING_GUIDE.md#inside-the-six-projects)
+[LinkedIn](https://www.linkedin.com/in/s-v-s-ramakrishna-naidu-39611a444/) · [Projects](#selected-projects) · [FinTrack tour](#fintrack-in-action) · [Examples](https://github.com/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#run-the-project-examples) · [Design notes](https://github.com/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#inside-the-seven-projects)
 
 ![An Andhra street, rice fields and a developer’s desk at sunset](assets/portfolio-cover.webp)
+
+## Featured project · [ZORA](https://github.com/svsramakrishnanaidu-rgb/zora)
+
+**TypeScript · Next.js · PostgreSQL**
+
+[Try a TypeScript task](https://zora-snowy.vercel.app/learn/TS/1) · [Architecture](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/docs/architecture/README.md) · [Build checks](https://github.com/svsramakrishnanaidu-rgb/zora/actions)
+
+**What happens when eight requests claim the same reward?** ZORA credits the quest once. The [concurrency test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-xp-idempotency.ts) checks that seven requests are marked as duplicates and that the learner’s XP matches a single reward.
+
+[Reward logic](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/backend/rpg/server.ts) · [Browser runner](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/public/runner-frame.html) · [Runner isolation test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/runner-isolation.mjs)
 
 ## Selected projects
 
@@ -76,13 +86,14 @@ The dashboard shows ₹5,520 in total expenses. Switch to the monthly summary to
 
 **What if the journal won’t open?** The last screen shows a read error. You can retry without clearing your records. The test simulates a failed read, restores access and checks that the error disappears. [Retry test](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart#L130-L143) · [Damaged data test](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart#L186-L196)
 
-[All FinTrack screens](https://github.com/svsramakrishnanaidu-rgb/fin-tracker#app-preview) · [How HYDRO chooses a second model](ENGINEERING_GUIDE.md#how-hydro-chooses-a-second-model)
+[All FinTrack screens](https://github.com/svsramakrishnanaidu-rgb/fin-tracker#app-preview) · [How HYDRO chooses a second model](https://github.com/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#how-hydro-chooses-a-second-model)
 
 ## Project milestones
 
 <details>
-<summary>18 engineering milestones across six projects, with source code and tests</summary>
+<summary>21 engineering milestones across seven projects, with source code and tests</summary>
 
+- **ZORA** keeps private grading examples local when external execution providers are configured. [Private grading checks](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-private-grading.ts)
 - **HYDRO AI** passed 227 of 227 speech-planning checks, including recognizing Telugu written in Latin letters and turning ₹1,250 into spoken words. [Speech checks](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/498cf773048449f5df8041983376c727f1377cee/scripts/speech-selftest.mjs)
 - **DHRUVA AI** maps crops to 26 Andhra Pradesh district entries and includes calculator reference data for 18 crops. [District registry](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/f22e4a53b898741cea3c12eae8262360ab4c6165/src/data/ap-districts.ts) · [Crop reference table](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/f22e4a53b898741cea3c12eae8262360ab4c6165/src/lib/calculators.ts)
 - **LIMITLESS** matches questions against plant names and articles. Its tests cover common-name lookups, toxicity notes and what happens when a search finds no match. [Retrieval tests](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/fad4a741bb044e6e47b06d522882416882edf13b/lib/ai/retrieval.test.ts)
@@ -92,6 +103,8 @@ The dashboard shows ₹5,520 in total expenses. Switch to the monthly summary to
 
 | Project | Implementation milestone | Behavior you can verify |
 | --- | --- | --- |
+| ZORA | [Concurrent reward claims](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-xp-idempotency.ts) | Eight requests for one quest produce a single reward record. |
+| ZORA | [JavaScript isolation](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/runner-isolation.mjs) | The browser test checks that learner code runs without access to the page’s window or document. |
 | HYDRO AI | [Adaptive model ranking](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/main/src/core/router.ts) | After three recorded calls, the router estimates a model’s reliability from its successes and failures. |
 | HYDRO AI | [Contradiction tracking](https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/main/src/core/claims.ts) | When two similar claims have opposite polarity, the claim ledger keeps them separate and records the conflict. |
 | DHRUVA AI | [District crop lists](https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/main/src/data/ap-districts.ts) | The district lookup preserves the curated crop order and appends additional matches once per crop slug. |

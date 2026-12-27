@@ -1,8 +1,10 @@
 # Engineering notes
 
-[Portfolio](README.md) · [Browser demos](#browser-demos) · [Local examples](#run-the-project-examples) · [Design decisions](#inside-the-six-projects) · [Test results](#reproduce-the-recorded-results)
+[Portfolio](README.md) · [Browser demos](#browser-demos) · [Local examples](#run-the-project-examples) · [Design decisions](#inside-the-seven-projects) · [Test results](#reproduce-the-recorded-results)
 
 ## Browser demos
+
+- **ZORA** — [Open the first TypeScript task](https://zora-snowy.vercel.app/learn/TS/1) and compare the sample input with the expected output. [Browse the source](https://github.com/svsramakrishnanaidu-rgb/zora)
 
 - **DHRUVA AI** — Pick a district and follow a crop from the local list to its reference page. [Open District Explorer](https://dhruvaai-eosin.vercel.app/districts)
 - **LEO.AI** — From the home page, choose **Track** and enter `LEO-2026-1001`. The four stages belong to a sample pothole report. [Open the civic reporting prototype](https://leo-ai-pi.vercel.app/)
@@ -11,7 +13,17 @@
 
 ## Run the project examples
 
-Each heading links to the source repository. The HYDRO example includes the clone step. For the other projects, run the commands from the root of a local checkout. All six examples use local data and require no AI credentials.
+Each heading links to the source repository. The HYDRO example includes the clone step. For the other projects, run the commands from the root of a local checkout. All seven examples use local data and require no AI credentials.
+
+### [ZORA](https://github.com/svsramakrishnanaidu-rgb/zora)
+
+With Bun and the project dependencies installed, run this from the ZORA repository root. The test uses a temporary PGlite database.
+
+```sh
+bun tests/integration/verify-xp-idempotency.ts
+```
+
+Look for a single reward after eight simultaneous claims. [Read the assertions](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-xp-idempotency.ts).
 
 ### [HYDRO AI](https://github.com/svsramakrishnanaidu-rgb/Hybridai)
 
@@ -72,7 +84,11 @@ python3 -m examples.consent_decisions
 
 With Python 3.11 or later, the policy returns `AUTO` for the read, `ASK` for the rename and `DENY` for the read after revocation. All three requests use a simulated file and a fixed clock. [Permission example](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/examples/consent_decisions.py)
 
-## Inside the six projects
+## Inside the seven projects
+
+### How ZORA prevents duplicate rewards
+
+A learner may retry a claim while the first request is still in flight. The [reward service](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/backend/rpg/server.ts) handles the claim. The [integration test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-xp-idempotency.ts) sends eight concurrent requests for the same quest, counts the reward rows and checks the profile total. It also checks that different rewards still add up correctly.
 
 ### How HYDRO chooses a second model
 
