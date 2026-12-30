@@ -1,12 +1,17 @@
 # S. V. S. Ramakrishna Naidu
 
-**Software developer** · TypeScript, Flutter and Python
+![Developer portfolio banner. S. V. S. Ramakrishna Naidu, TypeScript, Flutter and Python.](assets/portfolio-header.svg)
 
-I build web and mobile apps for learning, personal finance and civic reporting. My current focus is ZORA, a coding platform where learners run code, get feedback and earn XP.
+I build web and mobile projects for education, personal finance and civic reporting in India. My current focus is **ZORA**, a full-stack coding and learning platform.
 
-[LinkedIn](https://www.linkedin.com/in/s-v-s-ramakrishna-naidu-39611a444/) · [Projects](#selected-projects) · [FinTrack tour](#fintrack-in-action) · [Examples](https://github.com/svsramakrishnanaidu-rgb/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#run-the-project-examples) · [Design notes](https://github.com/svsramakrishnanaidu-rgb/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#inside-the-seven-projects)
+[LinkedIn](https://www.linkedin.com/in/s-v-s-ramakrishna-naidu-39611a444/) · [Featured project](#featured-project--zora) · [Project gallery](#selected-projects) · [Engineering guide](ENGINEERING_GUIDE.md) · [Achievements](#github-achievements)
 
-![An Andhra street, rice fields and a developer’s desk at sunset](assets/portfolio-cover.webp)
+| Development focus | Explore the work |
+| --- | --- |
+| Full-stack development | [ZORA](https://github.com/svsramakrishnanaidu-rgb/zora) · Next.js, PostgreSQL, server-side grading |
+| AI and language processing | [HYDRO AI](https://github.com/svsramakrishnanaidu-rgb/Hybridai) · Model routing, English/Telugu speech planning |
+| Mobile and local persistence | [FinTrack](https://github.com/svsramakrishnanaidu-rgb/fin-tracker) · Flutter, expense storage and recovery |
+| Applied software | [DHRUVA AI](https://github.com/svsramakrishnanaidu-rgb/dhruvaai), [LEO.AI](https://github.com/svsramakrishnanaidu-rgb/leo-ai), [LIMITLESS](https://github.com/svsramakrishnanaidu-rgb/limitless), [LEO 2.0](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai) |
 
 ## Featured project · [ZORA](https://github.com/svsramakrishnanaidu-rgb/zora)
 
@@ -30,11 +35,14 @@ I build web and mobile apps for learning, personal finance and civic reporting. 
 
 ## Selected projects
 
+A gallery of six additional applications and research projects, with runnable examples and code links.
+
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/svsramakrishnanaidu-rgb/Hybridai"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/Hybridai/main/docs/artwork/cover.webp" width="100%" alt="Prisms splitting a beam of light"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/Hybridai">HYDRO AI</a></h3>
+<p><sub>Multi-provider AI application</sub></p>
 <p><strong>TypeScript · Next.js</strong></p>
 <p>Compare AI responses in chat. The speech example turns ₹1,250 into words in Telugu and English.</p>
 <p><a href="https://hybraai.vercel.app/">Open app</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/Hybridai/blob/main/examples/spoken-currency.mjs">Speech example</a></p>
@@ -42,6 +50,7 @@ I build web and mobile apps for learning, personal finance and civic reporting. 
 <td width="50%" valign="top">
 <a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/fin-tracker/main/docs/artwork/cover.webp" width="100%" alt="A pencil and coins on an open ledger"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker">FinTrack</a></h3>
+<p><sub>Offline-first mobile application</sub></p>
 <p><strong>Dart · Flutter</strong></p>
 <p>Log expenses offline and see where the money goes each month. FinTrack stores amounts in whole paise.</p>
 <p><a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker#app-preview">View screens</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/examples/paise_total.dart">Currency example</a></p>
@@ -51,6 +60,7 @@ I build web and mobile apps for learning, personal finance and civic reporting. 
 <td width="50%" valign="top">
 <a href="https://github.com/svsramakrishnanaidu-rgb/dhruvaai"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/dhruvaai/main/docs/artwork/cover.webp" width="100%" alt="Irrigated fields in Andhra Pradesh"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/dhruvaai">DHRUVA AI</a></h3>
+<p><sub>Agriculture information application</sub></p>
 <p><strong>React · TanStack Start</strong></p>
 <p>Explore crops in 26 districts of Andhra Pradesh. See why 20 mm of water over one acre comes to 80,937 litres.</p>
 <p><a href="https://dhruvaai-eosin.vercel.app/districts">Explore districts</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/dhruvaai/blob/main/examples/water-depth.mjs">Water calculator</a></p>
@@ -58,6 +68,7 @@ I build web and mobile apps for learning, personal finance and civic reporting. 
 <td width="50%" valign="top">
 <a href="https://github.com/svsramakrishnanaidu-rgb/leo-ai"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/leo-ai/main/docs/artwork/cover.webp" width="100%" alt="A cyclist on a street after the rain"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/leo-ai">LEO.AI</a></h3>
+<p><sub>Independent civic prototype</sub></p>
 <p><strong>React · TypeScript</strong></p>
 <p>Try a civic reporting prototype in Telugu, Hindi or English. Choose <strong>Track</strong> and enter <code>LEO-2026-1001</code> to follow a sample pothole report.</p>
 <p><a href="https://leo-ai-pi.vercel.app/">Try prototype</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/leo-ai/blob/main/examples/lookup-demo.mjs">Sample report</a></p>
@@ -67,6 +78,7 @@ I build web and mobile apps for learning, personal finance and civic reporting. 
 <td width="50%" valign="top">
 <a href="https://github.com/svsramakrishnanaidu-rgb/limitless"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/limitless/main/docs/artwork/cover.webp" width="100%" alt="Pressed basil in a field notebook"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/limitless">LIMITLESS</a></h3>
+<p><sub>Health education application</sub></p>
 <p><strong>TypeScript · Next.js</strong></p>
 <p>Find plants by regional name in a health education library. Try <code>tulasi</code> in the search example to see related articles and safety notes.</p>
 <p><a href="https://limitless-ai-three.vercel.app/library">Browse library</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/limitless/blob/main/examples/library-search.ts">Search example</a></p>
@@ -74,6 +86,7 @@ I build web and mobile apps for learning, personal finance and civic reporting. 
 <td width="50%" valign="top">
 <a href="https://github.com/svsramakrishnanaidu-rgb/leo2.0ai"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/leo2.0ai/main/docs/artwork/cover.webp" width="100%" alt="A brass key and glass panels"></a>
 <h3><a href="https://github.com/svsramakrishnanaidu-rgb/leo2.0ai">LEO 2.0 AI</a></h3>
+<p><sub>Reference policy and research workspace</sub></p>
 <p><strong>Python · Reference policy</strong></p>
 <p>Test three file permissions. Reading returns <code>AUTO</code>, renaming returns <code>ASK</code> and reading after consent is revoked returns <code>DENY</code>.</p>
 <p><a href="https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/leo_core/policy.py#L58">Read policy</a> · <a href="https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/examples/consent_decisions.py">Example code</a></p>
@@ -127,6 +140,13 @@ The dashboard shows ₹5,520 in total expenses. Switch to the monthly summary to
 | LIMITLESS | [Language fallback](https://github.com/svsramakrishnanaidu-rgb/limitless/blob/main/lib/health.test.ts) | An unknown language code resolves to English, and missing translations have a tested fallback. |
 | LEO 2.0 AI | [Approval for external writes](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/examples/consent_decisions.py) | The same scoped file grant permits a read and asks for fresh approval before a rename. |
 | LEO 2.0 AI | [Unknown action handling](https://github.com/svsramakrishnanaidu-rgb/leo2.0ai/blob/main/tests/test_policy.py) | The reference policy returns `DENY` when it cannot recognize an action’s impact. |
+
+</details>
+
+<details>
+<summary>Portfolio artwork</summary>
+
+![An Andhra street, rice fields and a developer’s desk at sunset](assets/portfolio-cover.webp)
 
 </details>
 

@@ -1,8 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-<title id="title">AI, Software and Digital Innovation</title><desc id="desc">Developer portfolio banner with violet and gold accents.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11111B"/><stop offset="1" stop-color="#291C42"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A78BFA" stroke-opacity=".12"/></pattern></defs>
-<rect width="1200" height="260" rx="18" fill="url(#bg)"/><rect width="1200" height="260" rx="18" fill="url(#grid)"/>
-<path d="M825 22L1120 22 1180 82 1180 238 900 238 825 164Z" fill="#A78BFA" fill-opacity=".05" stroke="#A78BFA" stroke-opacity=".3"/>
-<g fill="none" stroke="#D4AF37" stroke-width="2" opacity=".7"><path d="M900 65H1030L1100 130 1030 195H900L850 130Z"/><path d="M850 130H1100M900 65L1030 195M1030 65L900 195"/></g><g fill="#D4AF37"><circle cx="850" cy="130" r="5"/><circle cx="1100" cy="130" r="5"/><circle cx="900" cy="65" r="5"/><circle cx="1030" cy="195" r="5"/></g>
-<rect x="58" y="47" width="48" height="4" fill="#D4AF37"/>
-<g font-family="system-ui,Segoe UI,Arial,sans-serif"><text x="58" y="87" font-size="18" letter-spacing="4" fill="#D4AF37">DEVELOPER PORTFOLIO</text><text x="58" y="142" font-size="44" font-weight="700" fill="#FFFFFF">S. V. S. Ramakrishna Naidu</text><text x="58" y="184" font-size="23" fill="#D8C8FA">AI · Software · Digital Innovation</text><text x="58" y="220" font-size="16" fill="#B7B2C8">Building intelligent, practical digital experiences.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="title desc">
+<title id="title">S. V. S. Ramakrishna Naidu — Software developer</title>
+<desc id="desc">Navy portfolio identity, teal accent, web and mobile development, TypeScript, Flutter and Python.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1425"/><stop offset="1" stop-color="#162D46"/></linearGradient>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#9CB5CF" stroke-opacity=".09" fill="none"/></pattern>
+</defs>
+<rect width="1200" height="292" rx="20" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="290" rx="19" fill="url(#grid)" stroke="#4D6D86" stroke-opacity=".55"/>
+<rect x="44" y="40" width="5" height="210" rx="2" fill="#57D9C7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="72" y="70" fill="#79E8D5" font-size="18" font-weight="700" letter-spacing="3">SOFTWARE DEVELOPER</text>
+ <text x="70" y="131" fill="#F5FAFF" font-size="51" font-weight="700">S. V. S.</text>
+ <text x="70" y="187" fill="#F5FAFF" font-size="51" font-weight="700">Ramakrishna Naidu</text>
+ <text x="72" y="234" fill="#B8CADB" font-size="23">TypeScript · Flutter · Python</text>
+</g>
+<g transform="translate(820 36)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <rect x="0" y="0" width="332" height="220" rx="16" fill="#0F1D30" stroke="#385570"/>
+ <path d="M22 46H310" stroke="#385570"/>
+ <circle cx="25" cy="24" r="5" fill="#F3B76C"/><circle cx="43" cy="24" r="5" fill="#79A7F4"/><circle cx="61" cy="24" r="5" fill="#57D9C7"/>
+ <path d="M47 90h66m-66 25h110m-110 25h80m-80 25h55" stroke="#547493" stroke-width="8"/>
+ <path d="M213 93l-30 29 30 29m54-58 30 29-30 29M249 85l-20 75" stroke="#57D9C7" stroke-width="4" opacity=".8"/>
+ <path d="M170 184h122" stroke="#F3B76C" stroke-width="3"/>
+</g>
+</svg>
