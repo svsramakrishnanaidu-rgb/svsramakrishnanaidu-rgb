@@ -4,7 +4,7 @@
 
 ## Browser demos
 
-- **ZORA** — [Open the first TypeScript task](https://zora-snowy.vercel.app/learn/TS/1) and compare the sample input with the expected output. [Browse the source](https://github.com/svsramakrishnanaidu-rgb/zora)
+- **ZORA** — Sign in to [open the first TypeScript task](https://zora-snowy.vercel.app/learn/TS/1) and compare the sample input with the expected output. [Browse the source](https://github.com/svsramakrishnanaidu-rgb/zora)
 
 - **DHRUVA AI** — Pick a district and follow a crop from the local list to its reference page. [Open District Explorer](https://dhruvaai-eosin.vercel.app/districts)
 - **LEO.AI** — From the home page, choose **Track** and enter `LEO-2026-1001`. The four stages belong to a sample pothole report. [Open the civic reporting prototype](https://leo-ai-pi.vercel.app/)
@@ -89,6 +89,14 @@ With Python 3.11 or later, the policy returns `AUTO` for the read, `ASK` for the
 ### How ZORA prevents duplicate rewards
 
 A learner may retry a claim while the first request is still in flight. The [reward service](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/backend/rpg/server.ts) handles the claim. The [integration test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-xp-idempotency.ts) sends eight concurrent requests for the same quest, counts the reward rows and checks the profile total. It also checks that different rewards still add up correctly.
+
+### How ZORA handles account presence
+
+The [route access allowlist](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/backend/auth/route-access.ts) keeps authentication pages public. Protected pages require a verified session. Each authenticated tab has a connection identifier scoped to its session. The [shared presence migration](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/database/migrations/0011_world_hunters_presence.sql) stores heartbeat expiry and visibility state so the directory can reconcile presence across server instances. The [browser integration test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-auth-presence.ts) covers signed-out requests, forged cookies, page navigation, multiple tabs and disconnects. Run it against a disposable local database using the instructions in the test file.
+
+### How ZORA moderates accounts
+
+The [moderation design](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/docs/anti-cheat-moderation.md) separates community reports from server-observed risk signals. It documents warnings, suspensions, appeals, administrator controls and the test coverage. Production configuration and operational limits remain in the [owner checklist](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/docs/owner-action-checklist.md).
 
 ### How HYDRO chooses a second model
 

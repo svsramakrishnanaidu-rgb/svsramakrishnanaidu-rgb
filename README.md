@@ -4,19 +4,29 @@
 
 I build web and mobile apps for learning, personal finance and civic reporting. My current focus is ZORA, a coding platform where learners run code, get feedback and earn XP.
 
-[LinkedIn](https://www.linkedin.com/in/s-v-s-ramakrishna-naidu-39611a444/) · [Projects](#selected-projects) · [FinTrack tour](#fintrack-in-action) · [Examples](https://github.com/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#run-the-project-examples) · [Design notes](https://github.com/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#inside-the-seven-projects)
+[LinkedIn](https://www.linkedin.com/in/s-v-s-ramakrishna-naidu-39611a444/) · [Projects](#selected-projects) · [FinTrack tour](#fintrack-in-action) · [Examples](https://github.com/svsramakrishnanaidu-rgb/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#run-the-project-examples) · [Design notes](https://github.com/svsramakrishnanaidu-rgb/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#inside-the-seven-projects)
 
 ![An Andhra street, rice fields and a developer’s desk at sunset](assets/portfolio-cover.webp)
 
 ## Featured project · [ZORA](https://github.com/svsramakrishnanaidu-rgb/zora)
 
-**TypeScript · Next.js · PostgreSQL**
+**Full-stack coding platform · TypeScript · Next.js · PostgreSQL / Supabase**
 
-[Try a TypeScript task](https://zora-snowy.vercel.app/learn/TS/1) · [Architecture](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/docs/architecture/README.md) · [Build checks](https://github.com/svsramakrishnanaidu-rgb/zora/actions)
+<a href="https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/docs/redesign-screens/dashboard-desktop.png"><img src="https://raw.githubusercontent.com/svsramakrishnanaidu-rgb/zora/1c6e928bbbc8f29f7b57e57ce454b8b43ded4426/docs/redesign-screens/dashboard-desktop.png" alt="ZORA dashboard showing the learning and Hunter progression interface" width="100%"></a>
 
-**What happens when eight requests claim the same reward?** ZORA credits the quest once. The [concurrency test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-xp-idempotency.ts) checks that seven requests are marked as duplicates and that the learner’s XP matches a single reward.
+[Open ZORA](https://zora-snowy.vercel.app/learn/TS/1) (sign-in required) · [Architecture](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/docs/architecture/README.md) · [Build checks](https://github.com/svsramakrishnanaidu-rgb/zora/actions) · [Reviewed application commit](https://github.com/svsramakrishnanaidu-rgb/zora/commit/1c6e928bbbc8f29f7b57e57ce454b8b43ded4426)
 
-[Reward logic](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/backend/rpg/server.ts) · [Browser runner](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/public/runner-frame.html) · [Runner isolation test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/runner-isolation.mjs)
+| Product area | Engineering evidence |
+| --- | --- |
+| Learning | 1,500 tasks across 15 active tracks and 500 practice labs; server-side assessment with supported language runners |
+| Accounts and community | [Session access rules](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/backend/auth/route-access.ts), [site-wide presence test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-auth-presence.ts) and hunter visibility preferences |
+| Progress and fairness | [Concurrent XP claim test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-xp-idempotency.ts), [moderation rules and reports](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/docs/anti-cheat-moderation.md) |
+| Development experience | [Fullscreen learning test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-learn-fullscreen.ts), [browser runner isolation](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/runner-isolation.mjs) |
+| Delivery | [CI/CD and migration design](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/docs/cicd.md); [remaining infrastructure configuration](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/docs/owner-action-checklist.md) |
+
+**What happens when eight requests claim the same reward?** The [concurrency test](https://github.com/svsramakrishnanaidu-rgb/zora/blob/main/tests/integration/verify-xp-idempotency.ts) checks that seven requests are marked as duplicates and that the learner's XP matches a single reward.
+
+**Latest application revision checked December 30, 2026** — [`1c6e928`](https://github.com/svsramakrishnanaidu-rgb/zora/commit/1c6e928bbbc8f29f7b57e57ce454b8b43ded4426) passed GitHub build/test, dependency and secret scan, and CodeQL analysis. Vercel reports a successful deployment. Full live feature testing, throughput, and all external service settings are separate from these checks.
 
 ## Selected projects
 
@@ -86,7 +96,7 @@ The dashboard shows ₹5,520 in total expenses. Switch to the monthly summary to
 
 **What if the journal won’t open?** The last screen shows a read error. You can retry without clearing your records. The test simulates a failed read, restores access and checks that the error disappears. [Retry test](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart#L130-L143) · [Damaged data test](https://github.com/svsramakrishnanaidu-rgb/fin-tracker/blob/main/test/expense_provider_test.dart#L186-L196)
 
-[All FinTrack screens](https://github.com/svsramakrishnanaidu-rgb/fin-tracker#app-preview) · [How HYDRO chooses a second model](https://github.com/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#how-hydro-chooses-a-second-model)
+[All FinTrack screens](https://github.com/svsramakrishnanaidu-rgb/fin-tracker#app-preview) · [How HYDRO chooses a second model](https://github.com/svsramakrishnanaidu-rgb/svsramakrishnanaidu-rgb/blob/main/ENGINEERING_GUIDE.md#how-hydro-chooses-a-second-model)
 
 ## Project milestones
 
