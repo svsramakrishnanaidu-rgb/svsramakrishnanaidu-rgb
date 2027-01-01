@@ -152,7 +152,7 @@ The dashboard shows ₹5,520 in total expenses. Switch to the monthly summary to
 
 ## GitHub achievements
 
-**3 of 6 free achievement types earned** as of December 19, 2026. GitHub shows Quickdraw, YOLO and Pull Shark (base). [Official achievement history](https://github.com/svsramakrishnanaidu-rgb?tab=achievements)
+**3 of 6 free achievement types earned · 4 of 18 milestones verified** as of January 1, 2027. GitHub shows Quickdraw, YOLO and Pull Shark (Bronze · x2). [Official achievement history](https://github.com/svsramakrishnanaidu-rgb?tab=achievements)
 
 <details>
 <summary>View all 18 milestones and community-reported thresholds</summary>
@@ -161,7 +161,7 @@ The dashboard shows ₹5,520 in total expenses. Switch to the monthly summary to
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | Quickdraw | Earned | Close an issue or pull request within five minutes of opening it | 1 | — | — | — |
 | YOLO | Earned | Merge a pull request without a review | 1 | — | — | — |
-| Pull Shark | Earned · base | Author pull requests that are merged | 2 | 16 | 128 | 1,024 |
+| Pull Shark | Earned · Bronze (x2) | Author pull requests that are merged | 2 | 16 | 128 | 1,024 |
 | Pair Extraordinaire | Upcoming | Co-author commits in merged pull requests | 1 | 10 | 24 | 48 |
 | Galaxy Brain | Upcoming | Receive accepted answers in eligible GitHub Discussions | 2 | 8 | 16 | 32 |
 | Starstruck | Upcoming | Receive stars on a single repository | 16 | 128 | 512 | 4,096 |
